@@ -1,0 +1,89 @@
+continue.......and.........🎯 AI Resume Analyzer
+
+Smart recruitment made simple
+
+📊 Dashboard📄 Upload Resume💼 Job Postings🎯 Match Candidates
+
+Candidate Matching
+
+Select Job:-- Select a job --intern - ABC
+
+Top Candidates (2)
+
+#1
+
+Aruna Varsha R
+
+0 years experience
+
+50%
+
+Moderate Match
+
+Skills0%
+
+Experience100%
+
+Education100%
+
+arunavarshar@gmail.com
+
+#2
+
+PRABHU S
+
+0 years experience
+
+50%
+
+Moderate Match
+
+Skills0%
+
+Experience100%
+
+Education100%
+
+sec23ad170@sairamtap.edu.in
+
++91-9791185402
+
+© 2024 AI Resume Analyzer | Built with React & Flask
+
+0.......... why is it same for all? ........in "🎯 AI Resume Analyzer
+
+Smart recruitment made simple
+
+📊 Dashboard📄 Upload Resume💼 Job Postings🎯 Match Candidates
+
+Create Job Description
+
+Job Title *
+
+Company
+
+Location
+
+Job Description *
+
+Create Job
+
+Posted Jobs (1)
+
+intern
+
+ABC
+
+📍 Bangalore
+
+Required Skills: N/A
+
+Experience: 0 years
+
+Education: Not specified
+
+View Candidates
+
+© 2024 AI Resume Analyzer | Built with React & Flask
+
+1.5" i am not able to click and view the "view candidates",......... so for all these give me codes separatly...steps to do run next.....
