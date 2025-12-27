@@ -39,7 +39,7 @@ An intelligent HR-Tech system that automates resume screening and matches candid
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/your-username/resume-analyzer.git
+git clone https://github.com/your-userna/resume-analyzer.git
 cd resume-analyzer
 ```
 
